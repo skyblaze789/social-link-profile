@@ -1,0 +1,121 @@
+:root {
+  --Green: hsl(75, 94%, 57%);
+  --White: hsl(0, 0%, 100%);
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-VariableFont_slnt\,wght.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--Grey-900);
+  color: var(--White);
+  font-family: "inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.font-style-1 {
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  /* letter-spacing: 1px; */
+}
+
+.font-style-2 {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.font-style-3 {
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.font-style-4 {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: var(--White);
+}
+
+.container {
+  width: 20rem;
+  text-align: center;
+  background-color: var(--Grey-800);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.author-pic {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.author-info {
+  margin-block: 1.5rem;
+}
+
+.author-info h2 {
+  margin-bottom: 0.25rem;
+}
+
+.author-info h3 {
+  color: var(--Green);
+  padding: 0 0.75rem;
+}
+
+.author-desg {
+  margin-bottom: 1.25rem;
+}
+
+.social-link-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.875rem;
+}
+
+.social-link {
+  background-color: var(--Grey-700);
+  padding-block: 0.75rem;
+  border-radius: 8px;
+}
+
+.social-link:hover,
+.social-link:active,
+.social-link:focus {
+  background-color: var(--Green);
+  color: var(--Grey-900);
+}
+
+.attribution {
+  position: absolute;
+  bottom: 10px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
